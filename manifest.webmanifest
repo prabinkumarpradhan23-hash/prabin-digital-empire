@@ -1,0 +1,10 @@
+{
+  "name": "PRA_BIN DIGITAL EMPIRE",
+  "short_name": "PRA_BIN",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0d0d0f",
+  "theme_color": "#101010",
+  "description": "Create, learn, grow and connect.",
+  "icons": []
+}
