@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#101010">
+  <meta name="description" content="PRA_BIN DIGITAL EMPIRE — Create, learn, grow and connect.">
+  <title>PRA_BIN DIGITAL EMPIRE</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#"><span class="mark">PB</span><span>PRA_BIN <b>DIGITAL EMPIRE</b></span></a>
+  <div class="actions">
+    <button id="langBtn" class="ghost" type="button">हिन्दी</button>
+    <button id="adminOpen" class="outline" type="button" data-i18n="admin">Admin</button>
+  </div>
+</header>
+<main>
+  <section class="hero">
+    <p class="eyebrow">CREATE • LEARN • GROW • CONNECT</p>
+    <h1>PRA_BIN <span>DIGITAL EMPIRE</span></h1>
+    <p class="lead" data-i18n="tagline">One destination for creativity, learning and opportunities.</p>
+    <a class="primary" href="#portals" data-i18n="explore">Explore portals</a>
+  </section>
+  <section id="portals" class="section">
+    <div class="section-head"><p class="eyebrow">FOUR CONNECTED PORTALS</p><h2 data-i18n="ourPortals">Our portals</h2></div>
+    <div class="cards">
+      <article class="portal-card">
+        <div class="card-icon">🏍️</div><p class="tag">CREATOR BRAND</p>
+        <h3>PRA_BIN_250</h3><p data-i18n="bikeDesc">Biker content, videos, creator updates and social links.</p>
+        <a class="text-link" href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram ↗</a>
+      </article>
+      <article class="portal-card">
+        <div class="card-icon">💡</div><p class="tag">SKILLS & OPPORTUNITIES</p>
+        <h3>PRA_BIN EARN</h3><p data-i18n="earnDesc">Learn digital skills, explore safe opportunities and build projects.</p>
+        <a class="text-link" href="#earn-info" data-i18n="learnMore">Learn more ↓</a>
+      </article>
+      <article class="portal-card">
+        <div class="card-icon">⚡</div><p class="tag">EDUCATION</p>
+        <h3>Electrician Pro</h3><p data-i18n="electricDesc">Electrical notes, formulas, quizzes and safety learning.</p>
+        <a class="text-link" href="#electric-info" data-i18n="learnMore">Learn more ↓</a>
+      </article>
+      <article class="portal-card">
+        <div class="card-icon">🇮🇳</div><p class="tag">PUBLIC SERVICES</p>
+        <h3 data-i18n="govTitle">Government Portal</h3><p data-i18n="govDesc">Quick access to selected official Indian government websites.</p>
+        <a class="text-link" href="#gov-info" data-i18n="openLinks">Open links ↓</a>
+      </article>
+    </div>
+  </section>
+  <section class="section info-grid">
+    <article id="earn-info" class="info-panel"><p class="eyebrow">PRA_BIN EARN</p><h2 data-i18n="earnHeading">Build skills. Find opportunities.</h2><p data-i18n="earnBody">Start with free learning, portfolio projects and age-appropriate opportunities. Never pay a fee to unlock a promised job or guaranteed income.</p></article>
+    <article id="electric-info" class="info-panel"><p class="eyebrow">ELECTRICIAN PRO</p><h2 data-i18n="electricHeading">Learn electrical fundamentals.</h2><p data-i18n="electricBody">Use this portal for theory and revision. Practical electrical work must be supervised by a qualified adult or instructor and follow safety procedures.</p></article>
+  </section>
+  <section id="gov-info" class="section">
+    <div class="section-head"><p class="eyebrow">OFFICIAL EXTERNAL RESOURCES</p><h2 data-i18n="govHeading">Government services</h2><p class="muted" data-i18n="govNote">These links open external government websites. PRA_BIN DIGITAL EMPIRE is an independent private portal, not a government website.</p></div>
+    <div class="link-list">
+      <a href="https://www.india.gov.in/" target="_blank" rel="noopener"><span>National Portal of India</span><b>↗</b></a>
+      <a href="https://www.odisha.gov.in/" target="_blank" rel="noopener"><span>Government of Odisha</span><b>↗</b></a>
+      <a href="https://uidai.gov.in/" target="_blank" rel="noopener"><span>UIDAI — Aadhaar</span><b>↗</b></a>
+      <a href="https://www.digilocker.gov.in/" target="_blank" rel="noopener"><span>DigiLocker</span><b>↗</b></a>
+      <a href="https://www.ncs.gov.in/" target="_blank" rel="noopener"><span>National Career Service</span><b>↗</b></a>
+      <a href="https://scholarships.gov.in/" target="_blank" rel="noopener"><span>National Scholarship Portal</span><b>↗</b></a>
+    </div>
+  </section>
+  <section class="section notice"><b data-i18n="noticeTitle">Stay safe online</b><p data-i18n="noticeBody">Use official websites for applications and payments. Never share OTPs, passwords, Aadhaar details or banking PINs with anyone through this portal.</p></section>
+</main>
+<footer><span>© <span id="year"></span> PRA_BIN DIGITAL EMPIRE</span><span data-i18n="footer">Independent private project • Not a government website</span></footer>
+
+<dialog id="adminDialog">
+  <form method="dialog" class="dialog-head"><div><p class="eyebrow">PRIVATE AREA</p><h2 data-i18n="adminLogin">Admin login</h2></div><button class="close" aria-label="Close">×</button></form>
+  <div id="loginPanel">
+    <p class="muted small" data-i18n="loginHint">Sign in using the administrator account you create in Firebase Authentication.</p>
+    <label>Email<input id="email" type="email" autocomplete="username" placeholder="admin@example.com"></label>
+    <label>Password<input id="password" type="password" autocomplete="current-password" placeholder="Password"></label>
+    <button id="loginBtn" class="primary full" type="button">Sign in</button>
+  </div>
+  <div id="dashboard" hidden>
+    <p id="adminStatus" class="success"></p>
+    <label>Homepage announcement<textarea id="announcement" rows="3" placeholder="Write a short announcement..."></textarea></label>
+    <button id="saveBtn" class="primary full" type="button">Save announcement</button>
+    <button id="logoutBtn" class="outline full" type="button">Sign out</button>
+  </div>
+  <p id="authMessage" class="small" role="status"></p>
+</dialog>
+<script type="module" src="app.js"></script>
+</body>
+</html>
